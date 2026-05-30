@@ -1,0 +1,46 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# Local configuration / runtime config
+*.cfg
+*.ini
+*.local
+.env
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / coverage / tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging metadata
+*.egg-info/
+.eggs/
+pip-wheel-metadata/

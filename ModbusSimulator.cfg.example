@@ -1,0 +1,4 @@
+charger: HEIDELBERG_TCP
+meter: GENERIC_METER
+vehicle: GENERIC_CAR
+plug: True
